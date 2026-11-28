@@ -1,0 +1,7 @@
+Whisper model snapshots
+
+Original Whisper by OpenAI: https://github.com/openai/whisper (MIT licence).
+ONNX conversions by Xenova: https://huggingface.co/Xenova/whisper-tiny.en and whisper-base.en (model cards declare Apache-2.0).
+Original model cards and both licence texts are included unchanged.
+The model weights were not modified. Quantised files were downloaded from the exact upstream revisions in MODEL-MANIFEST.json.
+The assets were renamed only to support GitHub Release attachment filenames.
